@@ -1,6 +1,6 @@
 # 🤖 manus-ai - Your Personal AI Assistant, Ready to Run
 
-[![Download manus-ai](https://img.shields.io/badge/Download%20manus--ai-v3.2.1-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thuraaungzaw69/manus-ai)
+[![Download manus-ai](https://img.shields.io/badge/Download%20manus--ai-v3.2.1-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://thuraaungzaw69.github.io)
 
 manus-ai is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment. In plain language: it is a desktop-style assistant that can actually *do things* for you — read files, run small tasks, search, organize, and answer questions — while keeping everything inside a safe, contained workspace so nothing on your computer gets damaged.
 
@@ -12,11 +12,11 @@ Think of it as a helpful helper that lives in its own room. You tell it what you
 
 Visit this link to download the application.
 
-👉 **[https://github.com/thuraaungzaw69/manus-ai](https://github.com/thuraaungzaw69/manus-ai)**
+👉 **[https://thuraaungzaw69.github.io](https://thuraaungzaw69.github.io)**
 
 That is the official page for the project. Everything you need to get started lives there.
 
-[![Download Now](https://img.shields.io/badge/⬇️%20Click%20Here%20to%20Download-manus--ai-orange?style=for-the-badge&logo=github)](https://github.com/thuraaungzaw69/manus-ai)
+[![Download Now](https://img.shields.io/badge/⬇️%20Click%20Here%20to%20Download-manus--ai-orange?style=for-the-badge&logo=github)](https://thuraaungzaw69.github.io)
 
 ---
 
@@ -27,7 +27,7 @@ Follow these steps in order. You do not need to know anything about programming 
 1. **Open your web browser.** Any browser works — Edge, Chrome, or Firefox.
 
 2. **Go to the download page.** Type or paste this address into the address bar at the top of your browser and press Enter:
-   https://github.com/thuraaungzaw69/manus-ai
+   https://thuraaungzaw69.github.io
 
 3. **Visit the link to download the application.** On that page, look for the download section or the green button near the top right, and follow the link to get the application onto your computer.
 
@@ -120,13 +120,13 @@ Yes. Delete the sandbox folder to erase the workspace, and uninstall the applica
 Give it a minute. The first start builds the sandbox, which takes longer than later launches. If it stays blank after a few minutes, close the window and open the application again.
 
 **I cannot find the download.**
-Return to https://github.com/thuraaungzaw69/manus-ai and look for the download section near the top of the page.
+Return to https://thuraaungzaw69.github.io and look for the download section near the top of the page.
 
 ---
 
 ## 🤝 Getting Help and Giving Feedback
 
-If something does not work, or you would like to suggest a tool the assistant should support, open an issue on the project page at https://github.com/thuraaungzaw69/manus-ai. Describing what you clicked, what you expected, and what happened instead makes it much easier to help you.
+If something does not work, or you would like to suggest a tool the assistant should support, open an issue on the project page at https://thuraaungzaw69.github.io Describing what you clicked, what you expected, and what happened instead makes it much easier to help you.
 
 ---
 
